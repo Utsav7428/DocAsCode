@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200">
+  <defs>
+    <style>
+      .box { fill: #f8f9fa; stroke: #343a40; stroke-width: 2; rx: 8; }
+      .text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; fill: #212529; text-anchor: middle; font-weight: bold; }
+      .subtext { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; fill: #495057; text-anchor: middle; }
+      .arrow { stroke: #495057; stroke-width: 2; fill: none; }
+      .arrowhead { fill: #495057; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" class="arrowhead" />
+    </marker>
+  </defs>
+
+  <!-- Step 1 -->
+  <rect class="box" x="20" y="60" width="160" height="80" />
+  <text class="text" x="100" y="95">1. Ingestion</text>
+  <text class="subtext" x="100" y="115">Pandoc (.docx to .adoc)</text>
+
+  <path class="arrow" marker-end="url(#arrow)" d="M 180 100 L 230 100" />
+
+  <!-- Step 2 -->
+  <rect class="box" x="240" y="60" width="160" height="80" />
+  <text class="text" x="320" y="95">2. Human-in-Loop</text>
+  <text class="subtext" x="320" y="115">Add PUML &amp; Code Blocks</text>
+
+  <path class="arrow" marker-end="url(#arrow)" d="M 400 100 L 450 100" />
+
+  <!-- Step 3 -->
+  <rect class="box" x="460" y="60" width="160" height="80" />
+  <text class="text" x="540" y="95">3. Automation</text>
+  <text class="subtext" x="540" y="115">Maven &amp; Asciidoctor</text>
+
+  <path class="arrow" marker-end="url(#arrow)" d="M 620 100 L 670 100" />
+
+  <!-- Step 4 -->
+  <rect class="box" x="680" y="60" width="160" height="80" />
+  <text class="text" x="760" y="95">4. Deployment</text>
+  <text class="subtext" x="760" y="115">Static HTML Website</text>
+</svg>
