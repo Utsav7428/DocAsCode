@@ -1,0 +1,17 @@
+= System Documentation
+:toc: left
+
+== Overview
+This document represents the core architecture flow, generated seamlessly via AsciiDoc and Maven.
+
+== API Configuration
+Use the following block to configure the application properties:
+
+[source,yaml]
+----
+server:
+  port: 8080
+spring:
+  application:
+    name: core-service
+----
